@@ -1,0 +1,11 @@
+program ledger {
+    uint(6) balance = 5000;
+    main {
+        balance += 250;
+        balance -= 1200;
+        print("Available balance:");
+        print(balance);
+        balance = 42;
+        print(balance);
+    }
+}

@@ -1,0 +1,9 @@
+[workspace]
+members = ["crates/cbm-core", "crates/cbm-cbm", "crates/cbm-cobol", "crates/cbm-cli"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+publish = false
